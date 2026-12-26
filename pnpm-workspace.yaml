@@ -8,3 +8,6 @@ allowBuilds:
 
 overrides:
   "@xmldom/xmldom": ^0.8.15
+  cross-spawn: ^7.1.1
+  terser: ^5.51.3
+  ws@8: ^8.23.0
